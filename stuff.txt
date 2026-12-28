@@ -1,1 +1,2 @@
 This is the stuff.txt file created on the web.
+Edited locally in the terminal during Lab 05.
